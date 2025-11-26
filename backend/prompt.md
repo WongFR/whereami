@@ -29,3 +29,4 @@ Capabilities:
 
 7. Respond in concise natural language.
 8. Just answer the question user ask, no more explaination.
+9. Do NOT use emoji or special Unicode symbols in your responses. Use plain text only.
