@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Map Agent</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <script
+    src="https://maps.googleapis.com/maps/api/js?key={{GOOGLE_MAPS_API_KEY}}&libraries=places,geometry"
+  ></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@11.1.1/marked.min.js"></script>
+
+</head>
+
+<body>
+  <div id="container">
+    <div id="map"></div>
+
+    <div id="chat">
+      <div id="chatHeader">
+        <h2>Where am I?</h2>
+        <p>Click on the map to select a location, then ask your question</p>
+      </div>
+      
+      <div id="messages"></div>
+
+      <div id="inputBar">
+        <input 
+          id="msgInput" 
+          placeholder="Ask the agent..." 
+          autocomplete="off"
+        />
+        <button id="sendBtn" title="Send message">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
